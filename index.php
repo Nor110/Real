@@ -1,6 +1,5 @@
 <?php
 $name = "Nor";
-echo $value;
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -11,7 +10,7 @@ echo $value;
         </head>
         <body>
             <p>
-                <?php echo "Hej "; ?>
+                <?php echo "Hej $name"; ?>
             </p>
         </body>
     </html>
