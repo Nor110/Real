@@ -10,8 +10,9 @@ $name = "Nor";
         </head>
         <body>
             <form method="POST">
-                <input type="text">
-                <input type="password">
+                <input type="text" name="username">
+                <input type="password" name="password">
                 <input type="submit">Logga in</button>
+                </form>
         </body>
     </html>
