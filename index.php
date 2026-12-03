@@ -2,6 +2,8 @@
 $username = $_POST["username"];
 $password = $_POST["password"];
 $name = "Nor";
+echo $username;
+echo $password;
 ?>
 <!DOCTYPE html>
 <html lang="en">
