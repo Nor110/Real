@@ -9,8 +9,9 @@ $name = "Nor";
         <title>Document</title>
         </head>
         <body>
-            <p>
-                <?php echo "Hej $name"; ?>
-            </p>
+            <form method="POST">
+                <input type="text">
+                <input type="password">
+                <input type="submit">Logga in</button>
         </body>
     </html>
